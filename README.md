@@ -31,8 +31,6 @@ DT = -0.32
 Lower values aligned with success in this sample. Complete-case sample size: 47.
 
 <img width="2523" height="768" alt="image" src="https://github.com/user-attachments/assets/8aa17219-a051-4946-92b8-159853730871" />
-<img width="2539" height="1709" alt="image" src="https://github.com/user-attachments/assets/c986f0bb-4583-4132-aca6-3f176fbdfeb2" />
-<img width="1268" height="827" alt="image" src="https://github.com/user-attachments/assets/effa3892-173f-41e7-9215-64e45d72a033" />
 
 Link to Kaggle Writeup - https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/new-writeup-1795058355548
 Click the link and download button the right hand side of GATES_FINAL.xlsx. 
