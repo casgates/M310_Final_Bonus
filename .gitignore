@@ -1,0 +1,17 @@
+# Restricted competition data
+combine_results.csv
+combine_tracking.csv
+games.csv
+player_career_successes.csv
+player_play.csv
+players.csv
+
+# Workbook files
+Gates_Final.xlsx
+
+# Temporary Excel files
+Gates_Final.xlsx
+
+# Add exact filenames if stored elsewhere
+competition-data.csv
+GATES_FINAL_WORKBOOK.xlsx
